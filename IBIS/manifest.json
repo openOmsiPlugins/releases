@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "product": "openOMSI IBIS v6 Plugin",
-  "version": "v6.1.0",
-  "download_url": "https://github.com/openOmsiPlugins/releases/releases/download/ibis-v6.1.0/IBIS_v6_Release_Payload.zip",
-  "sha256": "8057132d1da58e17d7b9c074e3ef50371dc747e2b7e0556f8eb75ae8938bcc27",
-  "notes": "openOMSI IBIS v6.1.0 WebView2 Online-Setup (MB C2 Solo & Gelenkbus BVG)",
+  "version": "v6.2.0",
+  "download_url": "https://github.com/openOmsiPlugins/releases/releases/download/ibis-v6.2.0/IBIS_v6_Release_Payload.zip",
+  "sha256": "d26518ea46baa933e24d7145d730bdda0ff5508172dae80bf842e45f230cd126",
+  "notes": "openOMSI IBIS v6.2.0 WebView2 Online-Setup (MB C2 Solo/Gelenkbus BVG inkl. Slot 3 Mitte_Klein & MAN New Lion's City 10C/12C/18C/19C/21C)",
   "manifest_url": "https://raw.githubusercontent.com/openOmsiPlugins/releases/main/IBIS/manifest.json",
   "github_repo": "openOmsiPlugins/releases",
-  "built_at_utc": "2026-12-22T14:34:17Z",
+  "built_at_utc": "2026-12-22T17:10:49Z",
   "supported_buses": [
     {
       "id": "mb_c2_solo_bvg",
@@ -21,25 +21,25 @@
     },
     {
       "id": "man_nlc",
-      "name": "MAN New Lion's City (12C/18C/19C)",
-      "status": "prepared"
+      "name": "MAN New Lion's City (10C/12C/18C/19C/21C)",
+      "status": "active"
     }
   ],
   "artifacts": [
     {
       "filename": "openOMSI_IBIS_Setup.exe",
-      "size_bytes": 7921664,
-      "sha256": "a59304bde91a67e9ce7da70251b3d29e27913c42e8b50e7e0bccac5cebba1314"
+      "size_bytes": 7981056,
+      "sha256": "d9cdf8c1a74fcb01de07f25e8dcfb04c42e836b51553540ef36be891ee165249"
     },
     {
       "filename": "openOMSI_IBIS_Setup_Windows.zip",
-      "size_bytes": 3377082,
-      "sha256": "13ca56f90501c78d0356457eb0a50d3a4098ef5dd3a387d281e4b32dabb34312"
+      "size_bytes": 3414519,
+      "sha256": "9eca40fe011be3d30dc5e532237412ce0d6a7f1e98c347095bef4cf969c1dc03"
     },
     {
       "filename": "IBIS_v6_Release_Payload.zip",
-      "size_bytes": 114205,
-      "sha256": "8057132d1da58e17d7b9c074e3ef50371dc747e2b7e0556f8eb75ae8938bcc27"
+      "size_bytes": 136332,
+      "sha256": "d26518ea46baa933e24d7145d730bdda0ff5508172dae80bf842e45f230cd126"
     }
   ]
 }
