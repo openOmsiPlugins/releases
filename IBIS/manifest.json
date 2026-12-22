@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "product": "openOMSI IBIS v6 Plugin",
+  "version": "v6.1.0",
+  "download_url": "https://github.com/openOmsiPlugins/releases/releases/download/ibis-v6.1.0/IBIS_v6_Release_Payload.zip",
+  "sha256": "8057132d1da58e17d7b9c074e3ef50371dc747e2b7e0556f8eb75ae8938bcc27",
+  "notes": "openOMSI IBIS v6.1.0 WebView2 Online-Setup (MB C2 Solo & Gelenkbus BVG)",
+  "manifest_url": "https://raw.githubusercontent.com/openOmsiPlugins/releases/main/IBIS/manifest.json",
+  "github_repo": "openOmsiPlugins/releases",
+  "built_at_utc": "2026-12-22T14:34:17Z",
+  "supported_buses": [
+    {
+      "id": "mb_c2_solo_bvg",
+      "name": "MB C2 Solo (BVG)",
+      "status": "active"
+    },
+    {
+      "id": "mb_c2_gn_bvg",
+      "name": "MB C2 Gelenkbus (BVG)",
+      "status": "active"
+    },
+    {
+      "id": "man_nlc",
+      "name": "MAN New Lion's City (12C/18C/19C)",
+      "status": "prepared"
+    }
+  ],
+  "artifacts": [
+    {
+      "filename": "openOMSI_IBIS_Setup.exe",
+      "size_bytes": 7921664,
+      "sha256": "a59304bde91a67e9ce7da70251b3d29e27913c42e8b50e7e0bccac5cebba1314"
+    },
+    {
+      "filename": "openOMSI_IBIS_Setup_Windows.zip",
+      "size_bytes": 3377082,
+      "sha256": "13ca56f90501c78d0356457eb0a50d3a4098ef5dd3a387d281e4b32dabb34312"
+    },
+    {
+      "filename": "IBIS_v6_Release_Payload.zip",
+      "size_bytes": 114205,
+      "sha256": "8057132d1da58e17d7b9c074e3ef50371dc747e2b7e0556f8eb75ae8938bcc27"
+    }
+  ]
+}
